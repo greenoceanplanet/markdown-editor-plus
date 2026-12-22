@@ -2,3 +2,4 @@
 - 동작 원리(`Uri.joinPath` 감싸기)는 `extension.js` 머리 주석 참고. VS Code 업데이트 후 안 되면 내장 `markdown-language-features/dist/extension.js`의 `editor.js` 로딩부부터 확인.
 - README는 영어(`README.md`)가 기본이며, 고칠 때 `README.ko.md`도 함께 고친다.
 - 아이콘 원본은 `media/icon.svg`이고, 고치면 `media/icon.png`(256px)도 다시 뽑는다.
+- 수정후 적절히 알아서 커밋 
