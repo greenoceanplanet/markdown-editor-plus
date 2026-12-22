@@ -1,0 +1,2 @@
+- 기능 추가는 `media/mod.js`의 `FEATURES`에 항목 추가. 패키징은 `pnpm run package`.
+- 동작 원리(`Uri.joinPath` 감싸기)는 `extension.js` 머리 주석 참고. VS Code 업데이트 후 안 되면 내장 `markdown-language-features/dist/extension.js`의 `editor.js` 로딩부부터 확인.
