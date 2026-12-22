@@ -1,10 +1,13 @@
 # Markdown Editor Mod
 
-VS Code 내장 **Markdown Editor**(WYSIWYG)에 편의 기능을 더합니다. 편집기 오른쪽 아래의 흐린 메뉴(☰) 아이콘에서 기능을 켜고 끕니다.
+English | [한국어](https://github.com/greenoceanplanet/markdown-editor-mod/blob/main/README.ko.md)
 
-- **코드블럭 자동 줄바꿈**: 긴 줄을 박스 너비에 맞춰 접어 보여 줍니다. 문서 내용은 바뀌지 않습니다.
+Adds features to the **Markdown Editor** (WYSIWYG) built into VS Code. Turn features on and off from the faint menu icon (☰) at the bottom right of the editor.
 
-## 참고
+- **Code block word wrap** (menu label: 코드블럭 자동 줄바꿈): wraps long lines to fit the code block. Only the display changes; your document stays as it is.
 
-- 신뢰하지 않는 작업 영역에서는 동작하지 않습니다.
-- 공식 API가 없어 VS Code 내부 동작에 기대어 구현했습니다. VS Code 업데이트로 구조가 바뀌면 동작을 멈출 수 있습니다. VS Code 설치 파일은 수정하지 않습니다.
+## Notes
+
+- Requires VS Code 1.151 or later.
+- Does not run in untrusted workspaces.
+- VS Code has no official API for this, so the extension relies on internal behavior and may stop working after a VS Code update. It does not modify VS Code's installation files.

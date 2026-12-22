@@ -1,7 +1,7 @@
 {
   "name": "markdown-editor-mod",
   "displayName": "Markdown Editor Mod",
-  "description": "VS Code 내장 Markdown Editor(WYSIWYG)에 코드블럭 자동 줄바꿈 등 편의 기능을 더합니다. / Add-ons for the built-in Markdown Editor, starting with code block word wrap.",
+  "description": "Add-ons for VS Code's built-in Markdown Editor, starting with code block word wrap. / 내장 Markdown Editor 코드블럭 자동 줄바꿈",
   "version": "0.1.0",
   "publisher": "greenoceanplanet",
   "license": "MIT",
@@ -30,7 +30,8 @@
     "media/provider.html",
     "media/mod.js",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "README.ko.md"
   ],
   "contributes": {
     "markdown.codeBlockEditorProviders": [
