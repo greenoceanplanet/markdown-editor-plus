@@ -4,7 +4,7 @@ English | [한국어](https://github.com/greenoceanplanet/markdown-editor-plus/b
 
 Adds features to the **Markdown Editor** (WYSIWYG) built into VS Code. Turn features on and off from the faint menu icon (☰) at the bottom right of the editor.
 
-- **Code block word wrap** (menu label: 코드블럭 자동 줄바꿈): wraps long lines to fit the code block. Only the display changes; your document stays as it is.
+- **Code block word wrap** (menu label: Wrap long lines in code blocks): wraps long lines to fit the code block. Only the display changes; your document stays as it is.
 
 ## Notes
 

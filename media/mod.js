@@ -3,7 +3,7 @@
 const FEATURES = [
 	{
 		id: 'codeWrap',
-		label: '코드블럭 자동 줄바꿈',
+		label: 'Wrap long lines in code blocks',
 		default: true,
 		css: `
 html.mdmod-codeWrap .md-editor .md-code-block:not(.md-embedded-code-editor),
@@ -47,7 +47,7 @@ function start() {
 	const button = document.createElement('button');
 	button.type = 'button';
 	button.className = 'mdmod-button';
-	button.title = 'Markdown Editor Plus 메뉴';
+	button.title = 'Markdown Editor Plus menu';
 	button.setAttribute('aria-label', button.title);
 	button.setAttribute('aria-controls', menu.id);
 	button.innerHTML = ICON;
