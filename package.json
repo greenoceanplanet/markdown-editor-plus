@@ -1,6 +1,6 @@
 {
-  "name": "markdown-editor-mod",
-  "displayName": "Markdown Editor Mod",
+  "name": "markdown-editor-plus",
+  "displayName": "Markdown Editor Plus",
   "description": "Add-ons for VS Code's built-in Markdown Editor, starting with code block word wrap. / 내장 Markdown Editor 코드블럭 자동 줄바꿈",
   "version": "0.1.0",
   "publisher": "greenoceanplanet",
@@ -31,14 +31,15 @@
     "media/mod.js",
     "README.md",
     "LICENSE",
-    "README.ko.md"
+    "README.ko.md",
+    "media/icon.png"
   ],
   "contributes": {
     "markdown.codeBlockEditorProviders": [
       {
         "id": "resourceRoot",
         "selector": {
-          "language": "x-markdown-editor-mod-unused"
+          "language": "x-markdown-editor-plus-unused"
         },
         "source": {
           "kind": "static",
@@ -53,6 +54,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/greenoceanplanet/markdown-editor-mod.git"
-  }
+    "url": "https://github.com/greenoceanplanet/markdown-editor-plus.git"
+  },
+  "icon": "media/icon.png"
 }

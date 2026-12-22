@@ -47,7 +47,7 @@ function start() {
 	const button = document.createElement('button');
 	button.type = 'button';
 	button.className = 'mdmod-button';
-	button.title = 'Markdown Editor Mod 메뉴';
+	button.title = 'Markdown Editor Plus 메뉴';
 	button.setAttribute('aria-label', button.title);
 	button.setAttribute('aria-controls', menu.id);
 	button.innerHTML = ICON;
@@ -97,4 +97,4 @@ function start() {
 }
 
 // 여기서 난 오류가 편집기 자체를 막지 않게 한다.
-try { start(); } catch (error) { console.error('Markdown Editor Mod', error); }
+try { start(); } catch (error) { console.error('Markdown Editor Plus', error); }

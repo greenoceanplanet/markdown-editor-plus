@@ -1,6 +1,6 @@
-# Markdown Editor Mod
+# Markdown Editor Plus
 
-English | [한국어](https://github.com/greenoceanplanet/markdown-editor-mod/blob/main/README.ko.md)
+English | [한국어](https://github.com/greenoceanplanet/markdown-editor-plus/blob/main/README.ko.md)
 
 Adds features to the **Markdown Editor** (WYSIWYG) built into VS Code. Turn features on and off from the faint menu icon (☰) at the bottom right of the editor.
 

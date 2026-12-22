@@ -29,7 +29,7 @@ function activate(context) {
 				return loader;
 			}
 		} catch (error) {
-			console.error('Markdown Editor Mod', error);
+			console.error('Markdown Editor Plus', error);
 		}
 		return result;
 	}

@@ -1,6 +1,6 @@
-# Markdown Editor Mod
+# Markdown Editor Plus
 
-[English](https://github.com/greenoceanplanet/markdown-editor-mod/blob/main/README.md) | 한국어
+[English](https://github.com/greenoceanplanet/markdown-editor-plus/blob/main/README.md) | 한국어
 
 VS Code 내장 **Markdown Editor**(WYSIWYG)에 편의 기능을 더합니다. 편집기 오른쪽 아래의 흐린 메뉴(☰) 아이콘에서 기능을 켜고 끕니다.
 
